@@ -31,7 +31,7 @@ jobs:
         skip_git_check: true
       continue-on-error: true
 
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
 
     - name: Plain Test
       uses: ./
@@ -78,7 +78,7 @@ jobs:
         css: true
       continue-on-error: true
 
-    - uses: actions/upload-artifact@v6
+    - uses: actions/upload-artifact@v7
       with:
         name: log
         path: log.log
